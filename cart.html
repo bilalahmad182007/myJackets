@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Review your selected jackets, quantities, fixed Rs 200 delivery, and total at Al-Hamra Fashions." />
+  <title>Shopping Cart | AL-HAMRA FASHIONS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fredoka:wght@500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="cart">
+  <!-- Top Announcement Bar -->
+  <div class="announcement-bar">
+    Delivery Charges Rs 200 Fixed All Over Pakistan | Cash On Delivery Available
+  </div>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo">AL-HAMRA FASHIONS</a>
+
+      <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <form class="header-search" id="headerSearchForm" action="shop.html" method="GET">
+          <input type="search" name="q" id="headerSearchInput" placeholder="Search jackets or age..." aria-label="Search jackets" />
+          <button type="submit" aria-label="Search">Search</button>
+        </form>
+        <a href="cart.html" class="cart-btn active-cart" aria-label="Shopping Cart">
+          <span>Cart</span>
+          <span class="cart-badge" id="cartCounter">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div class="page-banner">
+        <h1>Your Shopping Cart</h1>
+        <p>Fixed Delivery: Rs 200 All Over Pakistan • Cash on Delivery</p>
+      </div>
+
+      <div id="cartContainer"></div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3 class="footer-logo">AL-HAMRA FASHIONS</h3>
+        <p>Premium kids and baby jackets across Pakistan with fixed Rs 200 delivery and Cash on Delivery.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><a href="cart.html">Shopping Cart</a></li>
+          <li><a href="checkout.html">Checkout</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Brand & Support</h4>
+        <ul class="footer-links">
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="https://wa.me/923236105179?text=Salam!%20Mujhe%20Al-Hamra%20Fashions%20se%20jacket%20order%20karni%20hai" target="_blank" rel="noopener noreferrer">WhatsApp: 0323 6105179</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; <span id="yearSpan"></span> AL-HAMRA FASHIONS. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/923236105179?text=Salam!%20Mujhe%20Al-Hamra%20Fashions%20se%20jacket%20order%20karni%20hai"
+     target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat on WhatsApp">
+    <span class="wa-dot"></span>
+    <span>WhatsApp Order</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
